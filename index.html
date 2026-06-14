@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivam Kumar | 3D Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 3D Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">S<span class="highlight">K</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="glass-panel hero-section">
+            <div class="hero-content">
+                <div class="glitch-wrapper">
+                    <h1 class="glitch" data-text="Shivam Kumar">Shivam Kumar</h1>
+                </div>
+                <h2><span class="typing-text">BCA Student & Web Developer</span><span class="cursor">&nbsp;</span></h2>
+                <p>Motivated BCA student specializing in Java and Web Development, seeking opportunities to apply strong problem-solving skills and hands-on experience in software development and modern web technologies.</p>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/shivamkumar206" target="_blank" class="glass-icon"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/shivamkumar" target="_blank" class="glass-icon"><i class="fab fa-github"></i></a>
+                    <a href="mailto:shivamk93557@gmail.com" class="glass-icon"><i class="fas fa-envelope"></i></a>
+                </div>
+                <div class="action-buttons">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#projects" class="btn btn-outline">View My Work</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="glass-panel">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-image-wrapper">
+                    <img src="profile.png" alt="Shivam Kumar" class="profile-image">
+                    <div class="image-glow"></div>
+                </div>
+                <div class="about-container">
+                    <div class="education-card hover-glow">
+                        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                        <h4>L.N. Mishra College of Business Management</h4>
+                        <p class="degree">Bachelor of Computer Applications (BCA)</p>
+                        <p class="date"><i class="far fa-calendar-alt"></i> Aug 2024 – Jul 2027 | <i class="fas fa-map-marker-alt"></i> Muzaffarpur, Bihar</p>
+                        <p class="coursework"><strong>Relevant Coursework:</strong> Data Structures, OOP, Web Technologies, DBMS</p>
+                    </div>
+                    <div class="activities-card hover-glow">
+                        <h3><i class="fas fa-running"></i> Extracurriculars</h3>
+                        <ul>
+                            <li>Actively solving problems on coding platforms to strengthen algorithms.</li>
+                            <li>Exploring full-stack web development through self-study.</li>
+                            <li>Participating in college-level technical events and workshops.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="glass-panel">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category hover-glow">
+                    <h3><i class="fas fa-code"></i> Programming</h3>
+                    <div class="skill-tags">
+                        <span>Java</span>
+                        <span>C</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category hover-glow">
+                    <h3><i class="fas fa-laptop-code"></i> Web Dev</h3>
+                    <div class="skill-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>Responsive Design</span>
+                    </div>
+                </div>
+                <div class="skill-category hover-glow">
+                    <h3><i class="fas fa-tools"></i> Tools</h3>
+                    <div class="skill-tags">
+                        <span>Git</span>
+                        <span>MS Excel</span>
+                        <span>PowerPoint</span>
+                    </div>
+                </div>
+                <div class="skill-category hover-glow">
+                    <h3><i class="fas fa-brain"></i> Concepts</h3>
+                    <div class="skill-tags">
+                        <span>OOP</span>
+                        <span>Problem Solving</span>
+                        <span>Algorithms</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="glass-panel">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card hover-glow">
+                    <div class="project-header">
+                        <h3>Personal Portfolio Website</h3>
+                        <div class="tech-stack">HTML, CSS, JavaScript</div>
+                    </div>
+                    <ul>
+                        <li>Designed and developed a responsive personal portfolio to showcase skills.</li>
+                        <li>Implemented modern UI/UX practices with glassmorphism design.</li>
+                        <li>Utilized semantic HTML5 and advanced CSS3 animations.</li>
+                    </ul>
+                </div>
+                <div class="project-card hover-glow">
+                    <div class="project-header">
+                        <h3>Java Console Application</h3>
+                        <div class="tech-stack">Java, OOP</div>
+                    </div>
+                    <ul>
+                        <li>Built a Java-based console app demonstrating core OOP concepts.</li>
+                        <li>Applied inheritance, encapsulation, and polymorphism.</li>
+                        <li>Implemented input validation for robust application behavior.</li>
+                    </ul>
+                </div>
+                <div class="project-card hover-glow">
+                    <div class="project-header">
+                        <h3>Static Web Page Design</h3>
+                        <div class="tech-stack">HTML, CSS</div>
+                    </div>
+                    <ul>
+                        <li>Created multiple static web pages focusing on layout design.</li>
+                        <li>Used CSS Flexbox and Grid for responsive, cross-browser layouts.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="glass-panel">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info-col">
+                    <h3>Let's Talk</h3>
+                    <p>I'm eager to contribute to innovative projects and grow as a developer. Fill out the form or reach me directly via email!</p>
+                    <div class="contact-details">
+                        <a href="mailto:shivamk93557@gmail.com" class="contact-item hover-glow">
+                            <i class="fas fa-envelope"></i> 
+                            <div>
+                                <span>Email Me</span>
+                                <small>shivamk93557@gmail.com</small>
+                            </div>
+                        </a>
+                        <div class="contact-item hover-glow">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span>Location</span>
+                                <small>Muzaffarpur, Bihar, India</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-col">
+                    <form id="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully! (Demo)'); this.reset();">
+                        <div class="input-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name"><i class="fas fa-user"></i> Your Name</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email"><i class="fas fa-at"></i> Your Email</label>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" rows="5" required placeholder=" "></textarea>
+                            <label for="message"><i class="fas fa-comment-alt"></i> Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shivam Kumar. Built with <i class="fas fa-heart"></i> and Three.js</p>
+    </footer>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
